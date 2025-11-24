@@ -1,0 +1,3328 @@
+!SESSION 2025-11-24 17:48:30.899 -----------------------------------------------
+eclipse.buildId=2018.3
+java.version=1.8.0_112
+java.vendor=Oracle Corporation
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=zh_TW
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -data C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk
+
+This is a continuation of log file C:\Users\Lab214\Desktop\conv_64_zcu104\project_1\project_1.sdk\.metadata\.bak_0.log
+Created Time: 2025-11-24 19:27:09.664
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:09.664
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Result: [null,      2  xczu7 (idcode 14730093 irlen 12 fpga)
+     5  arm_dap (idcode 5ba00477 irlen 4)]. Thread: Worker-32
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:09.665
+!MESSAGE XSCT Command: [ ::hsi::utils::set_current_hw_sw C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss ], Thread: Worker-32
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:16.554
+!MESSAGE XSCT command with result: [ ::hsi::utils::set_current_hw_sw C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss ], Result: [null, ]. Thread: Worker-32
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:16.554
+!MESSAGE XSCT Command: [::hsi::utils::get_hw_sw_details -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Thread: Worker-32
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:16.557
+!MESSAGE XSCT command with result: [::hsi::utils::get_hw_sw_details -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Result: [null, {"procname": "psu_cortexa53_0",
+"osname": "standalone",
+"osver": "6.8",
+}]. Thread: Worker-32
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:16.557
+!MESSAGE XSCT Command: [::hsi::utils::get_config_params_for_sw -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Thread: Worker-32
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:18.818
+!MESSAGE XSCT command with result: [::hsi::utils::get_config_params_for_sw -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Result: null. Thread: Worker-32
+
+!ENTRY org.eclipse.tcf 4 0 2025-11-24 19:27:18.819
+!MESSAGE TCF channel terminated
+!STACK 0
+java.net.SocketException: Connection reset
+	at java.net.SocketInputStream.read(SocketInputStream.java:209)
+	at java.net.SocketInputStream.read(SocketInputStream.java:141)
+	at java.io.BufferedInputStream.read1(BufferedInputStream.java:284)
+	at java.io.BufferedInputStream.read(BufferedInputStream.java:345)
+	at java.io.FilterInputStream.read(FilterInputStream.java:107)
+	at org.eclipse.tcf.core.ChannelTCP.get(ChannelTCP.java:185)
+	at org.eclipse.tcf.core.StreamChannel.read(StreamChannel.java:84)
+	at org.eclipse.tcf.core.AbstractChannel$1.run(AbstractChannel.java:327)
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:22.915
+!MESSAGE XSCT Command: [enable_info_messages], Thread: Worker-32
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:22.918
+!MESSAGE XSCT command with result: [enable_info_messages], Result: [null, ]. Thread: Worker-32
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:22.918
+!MESSAGE XSCT Command: [::hsi::utils::init_repo], Thread: Worker-32
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:23.125
+!MESSAGE XSCT command with result: [::hsi::utils::init_repo], Result: [null, ]. Thread: Worker-32
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:23.125
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-32
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:23.127
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [{Format=Invalid target. Use "connect" command to connect to hw_server/TCF agent, Time=1763983643126, Code=1}, ]. Thread: Worker-32
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:33.753
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:35.920
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#1]. Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:35.921
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:36.517
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1  Xilinx HW-Z1-ZCU104 FT4232H 19693A]. Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:36.517
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:36.597
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1  Xilinx HW-Z1-ZCU104 FT4232H 19693A]. Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:36.597
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:36.619
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Result: [null,      2  xczu7 (idcode 14730093 irlen 12 fpga)
+     5  arm_dap (idcode 5ba00477 irlen 4)]. Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:36.620
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:36.626
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1  Xilinx HW-Z1-ZCU104 FT4232H 19693A]. Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:36.627
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:36.648
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Result: [null,      2  xczu7 (idcode 14730093 irlen 12 fpga)
+     5  arm_dap (idcode 5ba00477 irlen 4)]. Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:36.649
+!MESSAGE XSCT Command: [ ::hsi::utils::set_current_hw_sw C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss ], Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:44.981
+!MESSAGE XSCT command with result: [ ::hsi::utils::set_current_hw_sw C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss ], Result: [null, ]. Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:44.981
+!MESSAGE XSCT Command: [::hsi::utils::get_hw_sw_details -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:44.984
+!MESSAGE XSCT command with result: [::hsi::utils::get_hw_sw_details -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Result: [null, {"procname": "psu_cortexa53_0",
+"osname": "standalone",
+"osver": "6.8",
+}]. Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:44.985
+!MESSAGE XSCT Command: [::hsi::utils::get_config_params_for_sw -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:45.024
+!MESSAGE XSCT command with result: [::hsi::utils::get_config_params_for_sw -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Result: [null, {"psu_cortexa53_0": {"archiver": {"category": "",
+"value": "aarch64-none-elf-ar",
+"default": "aarch64-none-elf-ar",
+"type": "string",
+"desc": "Archiver used to archive libraries for both BSP generation as well as for applications",
+"permit": "",
+"options": {},
+"range": "",
+},
+"compiler": {"category": "",
+"value": "aarch64-none-elf-gcc",
+"default": "aarch64-none-elf-gcc",
+"type": "string",
+"desc": "Compiler used to compile both BSP/Libraries and Applications.",
+"permit": "",
+"options": {},
+"range": "",
+},
+"compiler_flags": {"category": "",
+"value": "-O2 -c",
+"default": "-O2 -c",
+"type": "string",
+"desc": "Compiler flags used in BSP and library generation. '-c' flag stands for 'compile and assemble, but do not link'. Without this flag, gcc tries to link the code, which will fail bacause there is no application involved during libgen. '-O2' can be overwritten by extra compiler flags",
+"permit": "none",
+"options": {},
+"range": "",
+},
+"exec_mode": {"category": "",
+"value": "aarch64",
+"default": "aarch64",
+"type": "enum",
+"desc": "Execution mode of the processor - aarch32 vs aarch64",
+"permit": "",
+"options": {"AARCH32": "aarch32",
+"AARCH64": "aarch64",
+},
+"range": "",
+},
+"extra_compiler_flags": {"category": "",
+"value": "-g -Wall -Wextra",
+"default": "-g -Wall -Wextra",
+"type": "string",
+"desc": "Extra compiler flags used in BSP and library generation.",
+"permit": "",
+"options": {},
+"range": "",
+},
+},
+"standalone": {"enable_sw_intrusive_profiling": {"category": "sw_intrusive_profiling",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Enable S/W Intrusive Profiling on Hardware Targets",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"hypervisor_guest": {"category": "",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Enable hypervisor guest support for A53 64bit EL1 Non-Secure. If hypervisor_guest is not selected, BSP will be built for EL3.",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"lockstep_mode_debug": {"category": "",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Enable debug logic in non-JTAG boot mode, when Cortex R5 is configured in lockstep mode",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"microblaze_exceptions": {"category": "microblaze_exceptions",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Enable MicroBlaze Exceptions",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"predecode_fpu_exceptions": {"category": "microblaze_exceptions",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "(MicroBlaze) Predecode FPU exceptions and save operand info before invoking user registered exception handler.",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"profile_timer": {"category": "sw_intrusive_profiling",
+"value": "none",
+"default": "none",
+"type": "peripheral_instance",
+"desc": "Specify the Timer to use for Profiling. For PowerPC system, specify none to use PIT timer. For ARM system, specify none to use SCU timer",
+"permit": "",
+"options": {},
+"range": "",
+},
+"sleep_timer": {"category": "",
+"value": "none",
+"default": "none",
+"type": "peripheral_instance",
+"desc": "This parameter is used to select specific timer for sleep functionality",
+"permit": "user",
+"options": {},
+"range": "psu_ttc_3 psu_ttc_2 psu_ttc_1 psu_ttc_0 psu_iou_scntr psu_iou_scntrs",
+},
+"stdin": {"category": "",
+"value": "psu_uart_0",
+"default": "none",
+"type": "peripheral_instance",
+"desc": "stdin peripheral",
+"permit": "",
+"options": {},
+"range": "psu_coresight_0 psu_uart_0 psu_uart_1",
+},
+"stdout": {"category": "",
+"value": "psu_uart_0",
+"default": "none",
+"type": "peripheral_instance",
+"desc": "stdout peripheral",
+"permit": "",
+"options": {},
+"range": "psu_coresight_0 psu_uart_0 psu_uart_1",
+},
+"ttc_select_cntr": {"category": "",
+"value": "2",
+"default": "2",
+"type": "enum",
+"desc": "Selects the counter to be used in the repective module. Allowed range is 0-2",
+"permit": "user",
+"options": {"0": "0",
+"1": "1",
+"2": "2",
+},
+"range": "",
+},
+"zynqmp_fsbl_bsp": {"category": "",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Disable or Enable Optimization for FSBL's BSP. ZynqMP FSBL will set this to true",
+"permit": "",
+"options": {},
+"range": "",
+},
+},
+}]. Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:45.025
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:45.032
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1  Xilinx HW-Z1-ZCU104 FT4232H 19693A]. Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:45.033
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:45.055
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Result: [null,      2  xczu7 (idcode 14730093 irlen 12 fpga)
+     5  arm_dap (idcode 5ba00477 irlen 4)]. Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:45.056
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:45.065
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1  Xilinx HW-Z1-ZCU104 FT4232H 19693A]. Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:45.066
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:45.091
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Result: [null,      2  xczu7 (idcode 14730093 irlen 12 fpga)
+     5  arm_dap (idcode 5ba00477 irlen 4)]. Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:45.092
+!MESSAGE XSCT Command: [version -server], Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:45.094
+!MESSAGE XSCT command with result: [version -server], Result: [null, 2018.3]. Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:45.094
+!MESSAGE XSCT Command: [version], Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:45.095
+!MESSAGE XSCT command with result: [version], Result: [null, xsct 2018.3
+SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.]. Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:45.095
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:45.103
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1  Xilinx HW-Z1-ZCU104 FT4232H 19693A]. Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:45.104
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:45.126
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Result: [null,      2  xczu7 (idcode 14730093 irlen 12 fpga)
+     5  arm_dap (idcode 5ba00477 irlen 4)]. Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:45.127
+!MESSAGE XSCT Command: [jtag targets -set -filter {name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level == 0}], Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:45.149
+!MESSAGE XSCT command with result: [jtag targets -set -filter {name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level == 0}], Result: [null, ]. Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:45.150
+!MESSAGE XSCT Command: [jtag frequency], Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:45.162
+!MESSAGE XSCT command with result: [jtag frequency], Result: [null, 15000000]. Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:45.163
+!MESSAGE XSCT Command: [source C:/Xilinx/SDK/2018.3/scripts/sdk/util/zynqmp_utils.tcl], Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:45.164
+!MESSAGE XSCT command with result: [source C:/Xilinx/SDK/2018.3/scripts/sdk/util/zynqmp_utils.tcl], Result: [null, ]. Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:45.165
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A"} -index 1], Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:45.308
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A"} -index 1], Result: [null, ]. Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:45.308
+!MESSAGE XSCT Command: [loadhw -hw C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf -mem-ranges [list {0x80000000 0xbfffffff} {0x400000000 0x5ffffffff} {0x1000000000 0x7fffffffff}]], Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:45.580
+!MESSAGE XSCT command with result: [loadhw -hw C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf -mem-ranges [list {0x80000000 0xbfffffff} {0x400000000 0x5ffffffff} {0x1000000000 0x7fffffffff}]], Result: [null, design_1_wrapper]. Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:45.581
+!MESSAGE XSCT Command: [configparams force-mem-access 1], Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:45.590
+!MESSAGE XSCT command with result: [configparams force-mem-access 1], Result: [null, ]. Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:45.591
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A"} -index 1], Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:45.614
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A"} -index 1], Result: [null, ]. Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:45.614
+!MESSAGE XSCT Command: [source C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/psu_init.tcl], Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:45.622
+!MESSAGE XSCT command with result: [source C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/psu_init.tcl], Result: [null, ]. Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:45.623
+!MESSAGE XSCT Command: [psu_init], Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:46.778
+!MESSAGE XSCT command with result: [psu_init], Result: [null, ]. Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:46.779
+!MESSAGE XSCT Command: [after 1000], Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:47.782
+!MESSAGE XSCT command with result: [after 1000], Result: [null, ]. Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:47.783
+!MESSAGE XSCT Command: [psu_ps_pl_isolation_removal], Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:47.813
+!MESSAGE XSCT command with result: [psu_ps_pl_isolation_removal], Result: [null, ]. Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:47.814
+!MESSAGE XSCT Command: [after 1000], Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:48.824
+!MESSAGE XSCT command with result: [after 1000], Result: [null, ]. Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:48.824
+!MESSAGE XSCT Command: [psu_ps_pl_reset_config], Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:48.858
+!MESSAGE XSCT command with result: [psu_ps_pl_reset_config], Result: [null, ]. Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:48.858
+!MESSAGE XSCT Command: [catch {psu_protection}], Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:48.889
+!MESSAGE XSCT command with result: [catch {psu_protection}], Result: [null, 0]. Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:48.889
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~"*A53*0" && jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A"} -index 1], Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:48.918
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~"*A53*0" && jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A"} -index 1], Result: [null, ]. Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:48.919
+!MESSAGE XSCT Command: [rst -processor], Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:48.979
+!MESSAGE XSCT command with result: [rst -processor], Result: [null, ]. Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:48.979
+!MESSAGE XSCT Command: [dow C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122/Debug/20251122.elf], Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:49.727
+!MESSAGE XSCT command with result: [dow C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122/Debug/20251122.elf], Result: [null, ]. Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:49.728
+!MESSAGE XSCT Command: [configparams force-mem-access 0], Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:49.732
+!MESSAGE XSCT command with result: [configparams force-mem-access 0], Result: [null, ]. Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:49.734
+!MESSAGE XSCT Command: [ ::hsi::utils::set_current_hw_sw C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss ], Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:49.736
+!MESSAGE XSCT command with result: [ ::hsi::utils::set_current_hw_sw C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss ], Result: [null, ]. Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:49.737
+!MESSAGE XSCT Command: [::hsi::utils::get_hw_sw_details -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:49.739
+!MESSAGE XSCT command with result: [::hsi::utils::get_hw_sw_details -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Result: [null, {"procname": "psu_cortexa53_0",
+"osname": "standalone",
+"osver": "6.8",
+}]. Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:49.740
+!MESSAGE XSCT Command: [::hsi::utils::get_config_params_for_sw -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:27:49.776
+!MESSAGE XSCT command with result: [::hsi::utils::get_config_params_for_sw -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Result: [null, {"psu_cortexa53_0": {"archiver": {"category": "",
+"value": "aarch64-none-elf-ar",
+"default": "aarch64-none-elf-ar",
+"type": "string",
+"desc": "Archiver used to archive libraries for both BSP generation as well as for applications",
+"permit": "",
+"options": {},
+"range": "",
+},
+"compiler": {"category": "",
+"value": "aarch64-none-elf-gcc",
+"default": "aarch64-none-elf-gcc",
+"type": "string",
+"desc": "Compiler used to compile both BSP/Libraries and Applications.",
+"permit": "",
+"options": {},
+"range": "",
+},
+"compiler_flags": {"category": "",
+"value": "-O2 -c",
+"default": "-O2 -c",
+"type": "string",
+"desc": "Compiler flags used in BSP and library generation. '-c' flag stands for 'compile and assemble, but do not link'. Without this flag, gcc tries to link the code, which will fail bacause there is no application involved during libgen. '-O2' can be overwritten by extra compiler flags",
+"permit": "none",
+"options": {},
+"range": "",
+},
+"exec_mode": {"category": "",
+"value": "aarch64",
+"default": "aarch64",
+"type": "enum",
+"desc": "Execution mode of the processor - aarch32 vs aarch64",
+"permit": "",
+"options": {"AARCH32": "aarch32",
+"AARCH64": "aarch64",
+},
+"range": "",
+},
+"extra_compiler_flags": {"category": "",
+"value": "-g -Wall -Wextra",
+"default": "-g -Wall -Wextra",
+"type": "string",
+"desc": "Extra compiler flags used in BSP and library generation.",
+"permit": "",
+"options": {},
+"range": "",
+},
+},
+"standalone": {"enable_sw_intrusive_profiling": {"category": "sw_intrusive_profiling",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Enable S/W Intrusive Profiling on Hardware Targets",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"hypervisor_guest": {"category": "",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Enable hypervisor guest support for A53 64bit EL1 Non-Secure. If hypervisor_guest is not selected, BSP will be built for EL3.",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"lockstep_mode_debug": {"category": "",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Enable debug logic in non-JTAG boot mode, when Cortex R5 is configured in lockstep mode",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"microblaze_exceptions": {"category": "microblaze_exceptions",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Enable MicroBlaze Exceptions",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"predecode_fpu_exceptions": {"category": "microblaze_exceptions",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "(MicroBlaze) Predecode FPU exceptions and save operand info before invoking user registered exception handler.",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"profile_timer": {"category": "sw_intrusive_profiling",
+"value": "none",
+"default": "none",
+"type": "peripheral_instance",
+"desc": "Specify the Timer to use for Profiling. For PowerPC system, specify none to use PIT timer. For ARM system, specify none to use SCU timer",
+"permit": "",
+"options": {},
+"range": "",
+},
+"sleep_timer": {"category": "",
+"value": "none",
+"default": "none",
+"type": "peripheral_instance",
+"desc": "This parameter is used to select specific timer for sleep functionality",
+"permit": "user",
+"options": {},
+"range": "psu_ttc_3 psu_ttc_2 psu_ttc_1 psu_ttc_0 psu_iou_scntr psu_iou_scntrs",
+},
+"stdin": {"category": "",
+"value": "psu_uart_0",
+"default": "none",
+"type": "peripheral_instance",
+"desc": "stdin peripheral",
+"permit": "",
+"options": {},
+"range": "psu_coresight_0 psu_uart_0 psu_uart_1",
+},
+"stdout": {"category": "",
+"value": "psu_uart_0",
+"default": "none",
+"type": "peripheral_instance",
+"desc": "stdout peripheral",
+"permit": "",
+"options": {},
+"range": "psu_coresight_0 psu_uart_0 psu_uart_1",
+},
+"ttc_select_cntr": {"category": "",
+"value": "2",
+"default": "2",
+"type": "enum",
+"desc": "Selects the counter to be used in the repective module. Allowed range is 0-2",
+"permit": "user",
+"options": {"0": "0",
+"1": "1",
+"2": "2",
+},
+"range": "",
+},
+"zynqmp_fsbl_bsp": {"category": "",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Disable or Enable Optimization for FSBL's BSP. ZynqMP FSBL will set this to true",
+"permit": "",
+"options": {},
+"range": "",
+},
+},
+}]. Thread: Worker-39
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:28:21.674
+!MESSAGE XSCT Command: [disconnect tcfchan#1], Thread: Thread-2116
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:28:21.677
+!MESSAGE XSCT command with result: [disconnect tcfchan#1], Result: [null, ]. Thread: Thread-2116
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:04.703
+!MESSAGE XSCT Command: [::hsi::utils::get_bram_blocks C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf ], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:10.926
+!MESSAGE XSCT command with result: [::hsi::utils::get_bram_blocks C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf ], Result: [null, axi_bram_ctrl_0 axi_bram_ctrl_1]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:10.926
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:13.095
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#2]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:13.096
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:13.678
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Xilinx HW-Z1-ZCU104 FT4232H 19693A]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:13.679
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:13.716
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Xilinx HW-Z1-ZCU104 FT4232H 19693A]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:13.716
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:13.734
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Result: [null,      2  xczu7 (idcode 14730093 irlen 12 fpga)
+     5  arm_dap (idcode 5ba00477 irlen 4)]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:13.735
+!MESSAGE XSCT Command: [targets -set -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==0} -index 0], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:13.772
+!MESSAGE XSCT command with result: [targets -set -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==0} -index 0], Result: [null, ]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:13.773
+!MESSAGE XSCT Command: [fpga -file C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/design_1_wrapper.bit], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:25.289
+!MESSAGE XSCT command with result: [fpga -file C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/design_1_wrapper.bit], Result: [null, ]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:26.102
+!MESSAGE XSCT Command: [::hsi::utils::get_bram_blocks C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf ], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:26.110
+!MESSAGE XSCT command with result: [::hsi::utils::get_bram_blocks C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf ], Result: [null, axi_bram_ctrl_0 axi_bram_ctrl_1]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:34.018
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: Worker-43
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:34.020
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#2]. Thread: Worker-43
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:34.020
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-43
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:34.032
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Xilinx HW-Z1-ZCU104 FT4232H 19693A]. Thread: Worker-43
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:34.032
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-43
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:34.038
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Xilinx HW-Z1-ZCU104 FT4232H 19693A]. Thread: Worker-43
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:34.039
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Thread: Worker-43
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:34.066
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Result: [null,      2  xczu7 (idcode 14730093 irlen 12 fpga)
+     5  arm_dap (idcode 5ba00477 irlen 4)]. Thread: Worker-43
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:34.067
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-43
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:34.073
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Xilinx HW-Z1-ZCU104 FT4232H 19693A]. Thread: Worker-43
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:34.074
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Thread: Worker-43
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:34.097
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Result: [null,      2  xczu7 (idcode 14730093 irlen 12 fpga)
+     5  arm_dap (idcode 5ba00477 irlen 4)]. Thread: Worker-43
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:34.098
+!MESSAGE XSCT Command: [ ::hsi::utils::set_current_hw_sw C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss ], Thread: Worker-43
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:34.101
+!MESSAGE XSCT command with result: [ ::hsi::utils::set_current_hw_sw C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss ], Result: [null, ]. Thread: Worker-43
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:34.101
+!MESSAGE XSCT Command: [::hsi::utils::get_hw_sw_details -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Thread: Worker-43
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:34.104
+!MESSAGE XSCT command with result: [::hsi::utils::get_hw_sw_details -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Result: [null, {"procname": "psu_cortexa53_0",
+"osname": "standalone",
+"osver": "6.8",
+}]. Thread: Worker-43
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:34.105
+!MESSAGE XSCT Command: [::hsi::utils::get_config_params_for_sw -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Thread: Worker-43
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:36.413
+!MESSAGE XSCT command with result: [::hsi::utils::get_config_params_for_sw -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Result: null. Thread: Worker-43
+
+!ENTRY org.eclipse.tcf 4 0 2025-11-24 19:30:36.414
+!MESSAGE TCF channel terminated
+!STACK 0
+java.net.SocketException: Connection reset
+	at java.net.SocketInputStream.read(SocketInputStream.java:209)
+	at java.net.SocketInputStream.read(SocketInputStream.java:141)
+	at java.io.BufferedInputStream.read1(BufferedInputStream.java:284)
+	at java.io.BufferedInputStream.read(BufferedInputStream.java:345)
+	at java.io.FilterInputStream.read(FilterInputStream.java:107)
+	at org.eclipse.tcf.core.ChannelTCP.get(ChannelTCP.java:185)
+	at org.eclipse.tcf.core.StreamChannel.read(StreamChannel.java:84)
+	at org.eclipse.tcf.core.AbstractChannel$1.run(AbstractChannel.java:327)
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:40.501
+!MESSAGE XSCT Command: [enable_info_messages], Thread: Worker-43
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:40.503
+!MESSAGE XSCT command with result: [enable_info_messages], Result: [null, ]. Thread: Worker-43
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:40.504
+!MESSAGE XSCT Command: [::hsi::utils::init_repo], Thread: Worker-43
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:40.722
+!MESSAGE XSCT command with result: [::hsi::utils::init_repo], Result: [null, ]. Thread: Worker-43
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:40.722
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-43
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:40.724
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [{Format=Invalid target. Use "connect" command to connect to hw_server/TCF agent, Time=1763983840723, Code=1}, ]. Thread: Worker-43
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:45.508
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:45.514
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#1]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:45.515
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:46.085
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1  Xilinx HW-Z1-ZCU104 FT4232H 19693A]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:46.085
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:46.115
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1  Xilinx HW-Z1-ZCU104 FT4232H 19693A]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:46.116
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:46.136
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Result: [null,      2  xczu7 (idcode 14730093 irlen 12 fpga)
+     5  arm_dap (idcode 5ba00477 irlen 4)]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:46.137
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:46.143
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1  Xilinx HW-Z1-ZCU104 FT4232H 19693A]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:46.143
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:46.165
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Result: [null,      2  xczu7 (idcode 14730093 irlen 12 fpga)
+     5  arm_dap (idcode 5ba00477 irlen 4)]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:46.166
+!MESSAGE XSCT Command: [ ::hsi::utils::set_current_hw_sw C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss ], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:54.863
+!MESSAGE XSCT command with result: [ ::hsi::utils::set_current_hw_sw C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss ], Result: [null, ]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:54.863
+!MESSAGE XSCT Command: [::hsi::utils::get_hw_sw_details -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:54.867
+!MESSAGE XSCT command with result: [::hsi::utils::get_hw_sw_details -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Result: [null, {"procname": "psu_cortexa53_0",
+"osname": "standalone",
+"osver": "6.8",
+}]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:54.867
+!MESSAGE XSCT Command: [::hsi::utils::get_config_params_for_sw -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:54.903
+!MESSAGE XSCT command with result: [::hsi::utils::get_config_params_for_sw -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Result: [null, {"psu_cortexa53_0": {"archiver": {"category": "",
+"value": "aarch64-none-elf-ar",
+"default": "aarch64-none-elf-ar",
+"type": "string",
+"desc": "Archiver used to archive libraries for both BSP generation as well as for applications",
+"permit": "",
+"options": {},
+"range": "",
+},
+"compiler": {"category": "",
+"value": "aarch64-none-elf-gcc",
+"default": "aarch64-none-elf-gcc",
+"type": "string",
+"desc": "Compiler used to compile both BSP/Libraries and Applications.",
+"permit": "",
+"options": {},
+"range": "",
+},
+"compiler_flags": {"category": "",
+"value": "-O2 -c",
+"default": "-O2 -c",
+"type": "string",
+"desc": "Compiler flags used in BSP and library generation. '-c' flag stands for 'compile and assemble, but do not link'. Without this flag, gcc tries to link the code, which will fail bacause there is no application involved during libgen. '-O2' can be overwritten by extra compiler flags",
+"permit": "none",
+"options": {},
+"range": "",
+},
+"exec_mode": {"category": "",
+"value": "aarch64",
+"default": "aarch64",
+"type": "enum",
+"desc": "Execution mode of the processor - aarch32 vs aarch64",
+"permit": "",
+"options": {"AARCH32": "aarch32",
+"AARCH64": "aarch64",
+},
+"range": "",
+},
+"extra_compiler_flags": {"category": "",
+"value": "-g -Wall -Wextra",
+"default": "-g -Wall -Wextra",
+"type": "string",
+"desc": "Extra compiler flags used in BSP and library generation.",
+"permit": "",
+"options": {},
+"range": "",
+},
+},
+"standalone": {"enable_sw_intrusive_profiling": {"category": "sw_intrusive_profiling",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Enable S/W Intrusive Profiling on Hardware Targets",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"hypervisor_guest": {"category": "",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Enable hypervisor guest support for A53 64bit EL1 Non-Secure. If hypervisor_guest is not selected, BSP will be built for EL3.",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"lockstep_mode_debug": {"category": "",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Enable debug logic in non-JTAG boot mode, when Cortex R5 is configured in lockstep mode",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"microblaze_exceptions": {"category": "microblaze_exceptions",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Enable MicroBlaze Exceptions",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"predecode_fpu_exceptions": {"category": "microblaze_exceptions",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "(MicroBlaze) Predecode FPU exceptions and save operand info before invoking user registered exception handler.",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"profile_timer": {"category": "sw_intrusive_profiling",
+"value": "none",
+"default": "none",
+"type": "peripheral_instance",
+"desc": "Specify the Timer to use for Profiling. For PowerPC system, specify none to use PIT timer. For ARM system, specify none to use SCU timer",
+"permit": "",
+"options": {},
+"range": "",
+},
+"sleep_timer": {"category": "",
+"value": "none",
+"default": "none",
+"type": "peripheral_instance",
+"desc": "This parameter is used to select specific timer for sleep functionality",
+"permit": "user",
+"options": {},
+"range": "psu_ttc_3 psu_ttc_2 psu_ttc_1 psu_ttc_0 psu_iou_scntr psu_iou_scntrs",
+},
+"stdin": {"category": "",
+"value": "psu_uart_0",
+"default": "none",
+"type": "peripheral_instance",
+"desc": "stdin peripheral",
+"permit": "",
+"options": {},
+"range": "psu_coresight_0 psu_uart_0 psu_uart_1",
+},
+"stdout": {"category": "",
+"value": "psu_uart_0",
+"default": "none",
+"type": "peripheral_instance",
+"desc": "stdout peripheral",
+"permit": "",
+"options": {},
+"range": "psu_coresight_0 psu_uart_0 psu_uart_1",
+},
+"ttc_select_cntr": {"category": "",
+"value": "2",
+"default": "2",
+"type": "enum",
+"desc": "Selects the counter to be used in the repective module. Allowed range is 0-2",
+"permit": "user",
+"options": {"0": "0",
+"1": "1",
+"2": "2",
+},
+"range": "",
+},
+"zynqmp_fsbl_bsp": {"category": "",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Disable or Enable Optimization for FSBL's BSP. ZynqMP FSBL will set this to true",
+"permit": "",
+"options": {},
+"range": "",
+},
+},
+}]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:54.903
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:54.910
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1  Xilinx HW-Z1-ZCU104 FT4232H 19693A]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:54.911
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:54.934
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Result: [null,      2  xczu7 (idcode 14730093 irlen 12 fpga)
+     5  arm_dap (idcode 5ba00477 irlen 4)]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:54.935
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:54.942
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1  Xilinx HW-Z1-ZCU104 FT4232H 19693A]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:54.942
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:54.960
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Result: [null,      2  xczu7 (idcode 14730093 irlen 12 fpga)
+     5  arm_dap (idcode 5ba00477 irlen 4)]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:54.960
+!MESSAGE XSCT Command: [version -server], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:54.962
+!MESSAGE XSCT command with result: [version -server], Result: [null, 2018.3]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:54.962
+!MESSAGE XSCT Command: [version], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:54.963
+!MESSAGE XSCT command with result: [version], Result: [null, xsct 2018.3
+SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:54.963
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:54.970
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1  Xilinx HW-Z1-ZCU104 FT4232H 19693A]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:54.971
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:54.992
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Result: [null,      2  xczu7 (idcode 14730093 irlen 12 fpga)
+     5  arm_dap (idcode 5ba00477 irlen 4)]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:54.992
+!MESSAGE XSCT Command: [jtag targets -set -filter {name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level == 0}], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:55.014
+!MESSAGE XSCT command with result: [jtag targets -set -filter {name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level == 0}], Result: [null, ]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:55.015
+!MESSAGE XSCT Command: [jtag frequency], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:55.016
+!MESSAGE XSCT command with result: [jtag frequency], Result: [null, 15000000]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:55.017
+!MESSAGE XSCT Command: [source C:/Xilinx/SDK/2018.3/scripts/sdk/util/zynqmp_utils.tcl], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:55.018
+!MESSAGE XSCT command with result: [source C:/Xilinx/SDK/2018.3/scripts/sdk/util/zynqmp_utils.tcl], Result: [null, ]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:55.019
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A"} -index 1], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:55.070
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A"} -index 1], Result: [null, ]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:55.070
+!MESSAGE XSCT Command: [loadhw -hw C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf -mem-ranges [list {0x80000000 0xbfffffff} {0x400000000 0x5ffffffff} {0x1000000000 0x7fffffffff}]], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:55.344
+!MESSAGE XSCT command with result: [loadhw -hw C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf -mem-ranges [list {0x80000000 0xbfffffff} {0x400000000 0x5ffffffff} {0x1000000000 0x7fffffffff}]], Result: [null, design_1_wrapper]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:55.344
+!MESSAGE XSCT Command: [configparams force-mem-access 1], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:55.346
+!MESSAGE XSCT command with result: [configparams force-mem-access 1], Result: [null, ]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:55.347
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A"} -index 1], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:55.383
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A"} -index 1], Result: [null, ]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:55.384
+!MESSAGE XSCT Command: [source C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/psu_init.tcl], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:55.392
+!MESSAGE XSCT command with result: [source C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/psu_init.tcl], Result: [null, ]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:55.393
+!MESSAGE XSCT Command: [psu_init], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:56.749
+!MESSAGE XSCT command with result: [psu_init], Result: [null, ]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:56.750
+!MESSAGE XSCT Command: [after 1000], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:57.752
+!MESSAGE XSCT command with result: [after 1000], Result: [null, ]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:57.754
+!MESSAGE XSCT Command: [psu_ps_pl_isolation_removal], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:57.768
+!MESSAGE XSCT command with result: [psu_ps_pl_isolation_removal], Result: [null, ]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:57.769
+!MESSAGE XSCT Command: [after 1000], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:58.773
+!MESSAGE XSCT command with result: [after 1000], Result: [null, ]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:58.774
+!MESSAGE XSCT Command: [psu_ps_pl_reset_config], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:58.807
+!MESSAGE XSCT command with result: [psu_ps_pl_reset_config], Result: [null, ]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:58.808
+!MESSAGE XSCT Command: [catch {psu_protection}], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:58.828
+!MESSAGE XSCT command with result: [catch {psu_protection}], Result: [null, 0]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:58.828
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~"*A53*0" && jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A"} -index 1], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:58.857
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~"*A53*0" && jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A"} -index 1], Result: [null, ]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:58.858
+!MESSAGE XSCT Command: [rst -processor], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:58.908
+!MESSAGE XSCT command with result: [rst -processor], Result: [null, ]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:58.909
+!MESSAGE XSCT Command: [dow C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122/Debug/20251122.elf], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:59.606
+!MESSAGE XSCT command with result: [dow C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122/Debug/20251122.elf], Result: [null, ]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:59.607
+!MESSAGE XSCT Command: [configparams force-mem-access 0], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:59.611
+!MESSAGE XSCT command with result: [configparams force-mem-access 0], Result: [null, ]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:59.612
+!MESSAGE XSCT Command: [ ::hsi::utils::set_current_hw_sw C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss ], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:59.615
+!MESSAGE XSCT command with result: [ ::hsi::utils::set_current_hw_sw C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss ], Result: [null, ]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:59.615
+!MESSAGE XSCT Command: [::hsi::utils::get_hw_sw_details -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:59.618
+!MESSAGE XSCT command with result: [::hsi::utils::get_hw_sw_details -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Result: [null, {"procname": "psu_cortexa53_0",
+"osname": "standalone",
+"osver": "6.8",
+}]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:59.618
+!MESSAGE XSCT Command: [::hsi::utils::get_config_params_for_sw -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:59.654
+!MESSAGE XSCT command with result: [::hsi::utils::get_config_params_for_sw -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Result: [null, {"psu_cortexa53_0": {"archiver": {"category": "",
+"value": "aarch64-none-elf-ar",
+"default": "aarch64-none-elf-ar",
+"type": "string",
+"desc": "Archiver used to archive libraries for both BSP generation as well as for applications",
+"permit": "",
+"options": {},
+"range": "",
+},
+"compiler": {"category": "",
+"value": "aarch64-none-elf-gcc",
+"default": "aarch64-none-elf-gcc",
+"type": "string",
+"desc": "Compiler used to compile both BSP/Libraries and Applications.",
+"permit": "",
+"options": {},
+"range": "",
+},
+"compiler_flags": {"category": "",
+"value": "-O2 -c",
+"default": "-O2 -c",
+"type": "string",
+"desc": "Compiler flags used in BSP and library generation. '-c' flag stands for 'compile and assemble, but do not link'. Without this flag, gcc tries to link the code, which will fail bacause there is no application involved during libgen. '-O2' can be overwritten by extra compiler flags",
+"permit": "none",
+"options": {},
+"range": "",
+},
+"exec_mode": {"category": "",
+"value": "aarch64",
+"default": "aarch64",
+"type": "enum",
+"desc": "Execution mode of the processor - aarch32 vs aarch64",
+"permit": "",
+"options": {"AARCH32": "aarch32",
+"AARCH64": "aarch64",
+},
+"range": "",
+},
+"extra_compiler_flags": {"category": "",
+"value": "-g -Wall -Wextra",
+"default": "-g -Wall -Wextra",
+"type": "string",
+"desc": "Extra compiler flags used in BSP and library generation.",
+"permit": "",
+"options": {},
+"range": "",
+},
+},
+"standalone": {"enable_sw_intrusive_profiling": {"category": "sw_intrusive_profiling",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Enable S/W Intrusive Profiling on Hardware Targets",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"hypervisor_guest": {"category": "",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Enable hypervisor guest support for A53 64bit EL1 Non-Secure. If hypervisor_guest is not selected, BSP will be built for EL3.",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"lockstep_mode_debug": {"category": "",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Enable debug logic in non-JTAG boot mode, when Cortex R5 is configured in lockstep mode",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"microblaze_exceptions": {"category": "microblaze_exceptions",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Enable MicroBlaze Exceptions",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"predecode_fpu_exceptions": {"category": "microblaze_exceptions",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "(MicroBlaze) Predecode FPU exceptions and save operand info before invoking user registered exception handler.",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"profile_timer": {"category": "sw_intrusive_profiling",
+"value": "none",
+"default": "none",
+"type": "peripheral_instance",
+"desc": "Specify the Timer to use for Profiling. For PowerPC system, specify none to use PIT timer. For ARM system, specify none to use SCU timer",
+"permit": "",
+"options": {},
+"range": "",
+},
+"sleep_timer": {"category": "",
+"value": "none",
+"default": "none",
+"type": "peripheral_instance",
+"desc": "This parameter is used to select specific timer for sleep functionality",
+"permit": "user",
+"options": {},
+"range": "psu_ttc_3 psu_ttc_2 psu_ttc_1 psu_ttc_0 psu_iou_scntr psu_iou_scntrs",
+},
+"stdin": {"category": "",
+"value": "psu_uart_0",
+"default": "none",
+"type": "peripheral_instance",
+"desc": "stdin peripheral",
+"permit": "",
+"options": {},
+"range": "psu_coresight_0 psu_uart_0 psu_uart_1",
+},
+"stdout": {"category": "",
+"value": "psu_uart_0",
+"default": "none",
+"type": "peripheral_instance",
+"desc": "stdout peripheral",
+"permit": "",
+"options": {},
+"range": "psu_coresight_0 psu_uart_0 psu_uart_1",
+},
+"ttc_select_cntr": {"category": "",
+"value": "2",
+"default": "2",
+"type": "enum",
+"desc": "Selects the counter to be used in the repective module. Allowed range is 0-2",
+"permit": "user",
+"options": {"0": "0",
+"1": "1",
+"2": "2",
+},
+"range": "",
+},
+"zynqmp_fsbl_bsp": {"category": "",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Disable or Enable Optimization for FSBL's BSP. ZynqMP FSBL will set this to true",
+"permit": "",
+"options": {},
+"range": "",
+},
+},
+}]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:59.668
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~"*A53*0" && jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A"} -index 1], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:59.697
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~"*A53*0" && jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A"} -index 1], Result: [null, ]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:59.698
+!MESSAGE XSCT Command: [con], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:59.743
+!MESSAGE XSCT command with result: [con], Result: [null, ]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:59.748
+!MESSAGE XSCT Command: [disconnect tcfchan#1], Thread: Thread-2211
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:30:59.752
+!MESSAGE XSCT command with result: [disconnect tcfchan#1], Result: [null, ]. Thread: Thread-2211
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:32:31.373
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: Worker-41
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:32:33.547
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#2]. Thread: Worker-41
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:32:33.548
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-41
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:32:34.025
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Xilinx HW-Z1-ZCU104 FT4232H 19693A]. Thread: Worker-41
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:32:34.025
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-41
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:32:34.033
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Xilinx HW-Z1-ZCU104 FT4232H 19693A]. Thread: Worker-41
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:32:34.033
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Thread: Worker-41
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:32:34.053
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Result: [null,      2  xczu7 (idcode 14730093 irlen 12 fpga)
+     5  arm_dap (idcode 5ba00477 irlen 4)]. Thread: Worker-41
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:32:34.053
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-41
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:32:34.060
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Xilinx HW-Z1-ZCU104 FT4232H 19693A]. Thread: Worker-41
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:32:34.060
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Thread: Worker-41
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:32:34.083
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Result: [null,      2  xczu7 (idcode 14730093 irlen 12 fpga)
+     5  arm_dap (idcode 5ba00477 irlen 4)]. Thread: Worker-41
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:32:34.083
+!MESSAGE XSCT Command: [ ::hsi::utils::set_current_hw_sw C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss ], Thread: Worker-41
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:32:40.970
+!MESSAGE XSCT command with result: [ ::hsi::utils::set_current_hw_sw C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss ], Result: [null, ]. Thread: Worker-41
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:32:40.970
+!MESSAGE XSCT Command: [::hsi::utils::get_hw_sw_details -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Thread: Worker-41
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:32:40.973
+!MESSAGE XSCT command with result: [::hsi::utils::get_hw_sw_details -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Result: [null, {"procname": "psu_cortexa53_0",
+"osname": "standalone",
+"osver": "6.8",
+}]. Thread: Worker-41
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:32:40.974
+!MESSAGE XSCT Command: [::hsi::utils::get_config_params_for_sw -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Thread: Worker-41
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:32:43.511
+!MESSAGE XSCT command with result: [::hsi::utils::get_config_params_for_sw -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Result: null. Thread: Worker-41
+
+!ENTRY org.eclipse.tcf 4 0 2025-11-24 19:32:43.512
+!MESSAGE TCF channel terminated
+!STACK 0
+java.net.SocketException: Connection reset
+	at java.net.SocketInputStream.read(SocketInputStream.java:209)
+	at java.net.SocketInputStream.read(SocketInputStream.java:141)
+	at java.io.BufferedInputStream.read1(BufferedInputStream.java:284)
+	at java.io.BufferedInputStream.read(BufferedInputStream.java:345)
+	at java.io.FilterInputStream.read(FilterInputStream.java:107)
+	at org.eclipse.tcf.core.ChannelTCP.get(ChannelTCP.java:185)
+	at org.eclipse.tcf.core.StreamChannel.read(StreamChannel.java:84)
+	at org.eclipse.tcf.core.AbstractChannel$1.run(AbstractChannel.java:327)
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:32:47.587
+!MESSAGE XSCT Command: [enable_info_messages], Thread: Worker-41
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:32:47.589
+!MESSAGE XSCT command with result: [enable_info_messages], Result: [null, ]. Thread: Worker-41
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:32:47.590
+!MESSAGE XSCT Command: [::hsi::utils::init_repo], Thread: Worker-41
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:32:47.800
+!MESSAGE XSCT command with result: [::hsi::utils::init_repo], Result: [null, ]. Thread: Worker-41
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:32:47.801
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-41
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:32:47.802
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [{Format=Invalid target. Use "connect" command to connect to hw_server/TCF agent, Time=1763983967802, Code=1}, ]. Thread: Worker-41
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:32:53.030
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:32:53.036
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#1]. Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:32:53.036
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:32:53.518
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1  Xilinx HW-Z1-ZCU104 FT4232H 19693A]. Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:32:53.519
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:32:53.526
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1  Xilinx HW-Z1-ZCU104 FT4232H 19693A]. Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:32:53.526
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:32:53.548
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Result: [null,      2  xczu7 (idcode 14730093 irlen 12 fpga)
+     5  arm_dap (idcode 5ba00477 irlen 4)]. Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:32:53.549
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:32:53.555
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1  Xilinx HW-Z1-ZCU104 FT4232H 19693A]. Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:32:53.556
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:32:53.578
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Result: [null,      2  xczu7 (idcode 14730093 irlen 12 fpga)
+     5  arm_dap (idcode 5ba00477 irlen 4)]. Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:32:53.578
+!MESSAGE XSCT Command: [ ::hsi::utils::set_current_hw_sw C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss ], Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:01.960
+!MESSAGE XSCT command with result: [ ::hsi::utils::set_current_hw_sw C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss ], Result: [null, ]. Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:01.960
+!MESSAGE XSCT Command: [::hsi::utils::get_hw_sw_details -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:01.963
+!MESSAGE XSCT command with result: [::hsi::utils::get_hw_sw_details -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Result: [null, {"procname": "psu_cortexa53_0",
+"osname": "standalone",
+"osver": "6.8",
+}]. Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:01.964
+!MESSAGE XSCT Command: [::hsi::utils::get_config_params_for_sw -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:01.998
+!MESSAGE XSCT command with result: [::hsi::utils::get_config_params_for_sw -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Result: [null, {"psu_cortexa53_0": {"archiver": {"category": "",
+"value": "aarch64-none-elf-ar",
+"default": "aarch64-none-elf-ar",
+"type": "string",
+"desc": "Archiver used to archive libraries for both BSP generation as well as for applications",
+"permit": "",
+"options": {},
+"range": "",
+},
+"compiler": {"category": "",
+"value": "aarch64-none-elf-gcc",
+"default": "aarch64-none-elf-gcc",
+"type": "string",
+"desc": "Compiler used to compile both BSP/Libraries and Applications.",
+"permit": "",
+"options": {},
+"range": "",
+},
+"compiler_flags": {"category": "",
+"value": "-O2 -c",
+"default": "-O2 -c",
+"type": "string",
+"desc": "Compiler flags used in BSP and library generation. '-c' flag stands for 'compile and assemble, but do not link'. Without this flag, gcc tries to link the code, which will fail bacause there is no application involved during libgen. '-O2' can be overwritten by extra compiler flags",
+"permit": "none",
+"options": {},
+"range": "",
+},
+"exec_mode": {"category": "",
+"value": "aarch64",
+"default": "aarch64",
+"type": "enum",
+"desc": "Execution mode of the processor - aarch32 vs aarch64",
+"permit": "",
+"options": {"AARCH32": "aarch32",
+"AARCH64": "aarch64",
+},
+"range": "",
+},
+"extra_compiler_flags": {"category": "",
+"value": "-g -Wall -Wextra",
+"default": "-g -Wall -Wextra",
+"type": "string",
+"desc": "Extra compiler flags used in BSP and library generation.",
+"permit": "",
+"options": {},
+"range": "",
+},
+},
+"standalone": {"enable_sw_intrusive_profiling": {"category": "sw_intrusive_profiling",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Enable S/W Intrusive Profiling on Hardware Targets",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"hypervisor_guest": {"category": "",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Enable hypervisor guest support for A53 64bit EL1 Non-Secure. If hypervisor_guest is not selected, BSP will be built for EL3.",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"lockstep_mode_debug": {"category": "",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Enable debug logic in non-JTAG boot mode, when Cortex R5 is configured in lockstep mode",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"microblaze_exceptions": {"category": "microblaze_exceptions",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Enable MicroBlaze Exceptions",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"predecode_fpu_exceptions": {"category": "microblaze_exceptions",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "(MicroBlaze) Predecode FPU exceptions and save operand info before invoking user registered exception handler.",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"profile_timer": {"category": "sw_intrusive_profiling",
+"value": "none",
+"default": "none",
+"type": "peripheral_instance",
+"desc": "Specify the Timer to use for Profiling. For PowerPC system, specify none to use PIT timer. For ARM system, specify none to use SCU timer",
+"permit": "",
+"options": {},
+"range": "",
+},
+"sleep_timer": {"category": "",
+"value": "none",
+"default": "none",
+"type": "peripheral_instance",
+"desc": "This parameter is used to select specific timer for sleep functionality",
+"permit": "user",
+"options": {},
+"range": "psu_ttc_3 psu_ttc_2 psu_ttc_1 psu_ttc_0 psu_iou_scntr psu_iou_scntrs",
+},
+"stdin": {"category": "",
+"value": "psu_uart_0",
+"default": "none",
+"type": "peripheral_instance",
+"desc": "stdin peripheral",
+"permit": "",
+"options": {},
+"range": "psu_coresight_0 psu_uart_0 psu_uart_1",
+},
+"stdout": {"category": "",
+"value": "psu_uart_0",
+"default": "none",
+"type": "peripheral_instance",
+"desc": "stdout peripheral",
+"permit": "",
+"options": {},
+"range": "psu_coresight_0 psu_uart_0 psu_uart_1",
+},
+"ttc_select_cntr": {"category": "",
+"value": "2",
+"default": "2",
+"type": "enum",
+"desc": "Selects the counter to be used in the repective module. Allowed range is 0-2",
+"permit": "user",
+"options": {"0": "0",
+"1": "1",
+"2": "2",
+},
+"range": "",
+},
+"zynqmp_fsbl_bsp": {"category": "",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Disable or Enable Optimization for FSBL's BSP. ZynqMP FSBL will set this to true",
+"permit": "",
+"options": {},
+"range": "",
+},
+},
+}]. Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:01.999
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:02.006
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1  Xilinx HW-Z1-ZCU104 FT4232H 19693A]. Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:02.006
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:02.029
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Result: [null,      2  xczu7 (idcode 14730093 irlen 12 fpga)
+     5  arm_dap (idcode 5ba00477 irlen 4)]. Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:02.029
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:02.035
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1  Xilinx HW-Z1-ZCU104 FT4232H 19693A]. Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:02.036
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:02.057
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Result: [null,      2  xczu7 (idcode 14730093 irlen 12 fpga)
+     5  arm_dap (idcode 5ba00477 irlen 4)]. Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:02.057
+!MESSAGE XSCT Command: [version -server], Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:02.060
+!MESSAGE XSCT command with result: [version -server], Result: [null, 2018.3]. Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:02.060
+!MESSAGE XSCT Command: [version], Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:02.061
+!MESSAGE XSCT command with result: [version], Result: [null, xsct 2018.3
+SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.]. Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:02.061
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:02.068
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1  Xilinx HW-Z1-ZCU104 FT4232H 19693A]. Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:02.068
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:02.092
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Result: [null,      2  xczu7 (idcode 14730093 irlen 12 fpga)
+     5  arm_dap (idcode 5ba00477 irlen 4)]. Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:02.093
+!MESSAGE XSCT Command: [jtag targets -set -filter {name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level == 0}], Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:02.112
+!MESSAGE XSCT command with result: [jtag targets -set -filter {name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level == 0}], Result: [null, ]. Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:02.112
+!MESSAGE XSCT Command: [jtag frequency], Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:02.114
+!MESSAGE XSCT command with result: [jtag frequency], Result: [null, 15000000]. Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:02.114
+!MESSAGE XSCT Command: [source C:/Xilinx/SDK/2018.3/scripts/sdk/util/zynqmp_utils.tcl], Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:02.116
+!MESSAGE XSCT command with result: [source C:/Xilinx/SDK/2018.3/scripts/sdk/util/zynqmp_utils.tcl], Result: [null, ]. Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:02.116
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A"} -index 1], Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:02.145
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A"} -index 1], Result: [null, ]. Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:02.146
+!MESSAGE XSCT Command: [loadhw -hw C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf -mem-ranges [list {0x80000000 0xbfffffff} {0x400000000 0x5ffffffff} {0x1000000000 0x7fffffffff}]], Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:02.426
+!MESSAGE XSCT command with result: [loadhw -hw C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf -mem-ranges [list {0x80000000 0xbfffffff} {0x400000000 0x5ffffffff} {0x1000000000 0x7fffffffff}]], Result: [null, design_1_wrapper]. Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:02.427
+!MESSAGE XSCT Command: [configparams force-mem-access 1], Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:02.428
+!MESSAGE XSCT command with result: [configparams force-mem-access 1], Result: [null, ]. Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:02.429
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A"} -index 1], Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:02.455
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A"} -index 1], Result: [null, ]. Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:02.455
+!MESSAGE XSCT Command: [source C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/psu_init.tcl], Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:02.464
+!MESSAGE XSCT command with result: [source C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/psu_init.tcl], Result: [null, ]. Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:02.465
+!MESSAGE XSCT Command: [psu_init], Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:03.495
+!MESSAGE XSCT command with result: [psu_init], Result: [null, ]. Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:03.496
+!MESSAGE XSCT Command: [after 1000], Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:04.512
+!MESSAGE XSCT command with result: [after 1000], Result: [null, ]. Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:04.513
+!MESSAGE XSCT Command: [psu_ps_pl_isolation_removal], Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:04.524
+!MESSAGE XSCT command with result: [psu_ps_pl_isolation_removal], Result: [null, ]. Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:04.524
+!MESSAGE XSCT Command: [after 1000], Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:05.528
+!MESSAGE XSCT command with result: [after 1000], Result: [null, ]. Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:05.529
+!MESSAGE XSCT Command: [psu_ps_pl_reset_config], Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:05.577
+!MESSAGE XSCT command with result: [psu_ps_pl_reset_config], Result: [null, ]. Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:05.577
+!MESSAGE XSCT Command: [catch {psu_protection}], Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:05.632
+!MESSAGE XSCT command with result: [catch {psu_protection}], Result: [null, 0]. Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:05.633
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~"*A53*0" && jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A"} -index 1], Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:05.659
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~"*A53*0" && jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A"} -index 1], Result: [null, ]. Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:05.660
+!MESSAGE XSCT Command: [rst -processor], Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:05.776
+!MESSAGE XSCT command with result: [rst -processor], Result: [null, ]. Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:05.777
+!MESSAGE XSCT Command: [dow C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122/Debug/20251122.elf], Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:06.498
+!MESSAGE XSCT command with result: [dow C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122/Debug/20251122.elf], Result: [null, ]. Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:06.499
+!MESSAGE XSCT Command: [configparams force-mem-access 0], Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:06.500
+!MESSAGE XSCT command with result: [configparams force-mem-access 0], Result: [null, ]. Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:06.502
+!MESSAGE XSCT Command: [ ::hsi::utils::set_current_hw_sw C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss ], Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:06.504
+!MESSAGE XSCT command with result: [ ::hsi::utils::set_current_hw_sw C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss ], Result: [null, ]. Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:06.504
+!MESSAGE XSCT Command: [::hsi::utils::get_hw_sw_details -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:06.507
+!MESSAGE XSCT command with result: [::hsi::utils::get_hw_sw_details -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Result: [null, {"procname": "psu_cortexa53_0",
+"osname": "standalone",
+"osver": "6.8",
+}]. Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:06.508
+!MESSAGE XSCT Command: [::hsi::utils::get_config_params_for_sw -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:33:06.547
+!MESSAGE XSCT command with result: [::hsi::utils::get_config_params_for_sw -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Result: [null, {"psu_cortexa53_0": {"archiver": {"category": "",
+"value": "aarch64-none-elf-ar",
+"default": "aarch64-none-elf-ar",
+"type": "string",
+"desc": "Archiver used to archive libraries for both BSP generation as well as for applications",
+"permit": "",
+"options": {},
+"range": "",
+},
+"compiler": {"category": "",
+"value": "aarch64-none-elf-gcc",
+"default": "aarch64-none-elf-gcc",
+"type": "string",
+"desc": "Compiler used to compile both BSP/Libraries and Applications.",
+"permit": "",
+"options": {},
+"range": "",
+},
+"compiler_flags": {"category": "",
+"value": "-O2 -c",
+"default": "-O2 -c",
+"type": "string",
+"desc": "Compiler flags used in BSP and library generation. '-c' flag stands for 'compile and assemble, but do not link'. Without this flag, gcc tries to link the code, which will fail bacause there is no application involved during libgen. '-O2' can be overwritten by extra compiler flags",
+"permit": "none",
+"options": {},
+"range": "",
+},
+"exec_mode": {"category": "",
+"value": "aarch64",
+"default": "aarch64",
+"type": "enum",
+"desc": "Execution mode of the processor - aarch32 vs aarch64",
+"permit": "",
+"options": {"AARCH32": "aarch32",
+"AARCH64": "aarch64",
+},
+"range": "",
+},
+"extra_compiler_flags": {"category": "",
+"value": "-g -Wall -Wextra",
+"default": "-g -Wall -Wextra",
+"type": "string",
+"desc": "Extra compiler flags used in BSP and library generation.",
+"permit": "",
+"options": {},
+"range": "",
+},
+},
+"standalone": {"enable_sw_intrusive_profiling": {"category": "sw_intrusive_profiling",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Enable S/W Intrusive Profiling on Hardware Targets",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"hypervisor_guest": {"category": "",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Enable hypervisor guest support for A53 64bit EL1 Non-Secure. If hypervisor_guest is not selected, BSP will be built for EL3.",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"lockstep_mode_debug": {"category": "",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Enable debug logic in non-JTAG boot mode, when Cortex R5 is configured in lockstep mode",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"microblaze_exceptions": {"category": "microblaze_exceptions",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Enable MicroBlaze Exceptions",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"predecode_fpu_exceptions": {"category": "microblaze_exceptions",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "(MicroBlaze) Predecode FPU exceptions and save operand info before invoking user registered exception handler.",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"profile_timer": {"category": "sw_intrusive_profiling",
+"value": "none",
+"default": "none",
+"type": "peripheral_instance",
+"desc": "Specify the Timer to use for Profiling. For PowerPC system, specify none to use PIT timer. For ARM system, specify none to use SCU timer",
+"permit": "",
+"options": {},
+"range": "",
+},
+"sleep_timer": {"category": "",
+"value": "none",
+"default": "none",
+"type": "peripheral_instance",
+"desc": "This parameter is used to select specific timer for sleep functionality",
+"permit": "user",
+"options": {},
+"range": "psu_ttc_3 psu_ttc_2 psu_ttc_1 psu_ttc_0 psu_iou_scntr psu_iou_scntrs",
+},
+"stdin": {"category": "",
+"value": "psu_uart_0",
+"default": "none",
+"type": "peripheral_instance",
+"desc": "stdin peripheral",
+"permit": "",
+"options": {},
+"range": "psu_coresight_0 psu_uart_0 psu_uart_1",
+},
+"stdout": {"category": "",
+"value": "psu_uart_0",
+"default": "none",
+"type": "peripheral_instance",
+"desc": "stdout peripheral",
+"permit": "",
+"options": {},
+"range": "psu_coresight_0 psu_uart_0 psu_uart_1",
+},
+"ttc_select_cntr": {"category": "",
+"value": "2",
+"default": "2",
+"type": "enum",
+"desc": "Selects the counter to be used in the repective module. Allowed range is 0-2",
+"permit": "user",
+"options": {"0": "0",
+"1": "1",
+"2": "2",
+},
+"range": "",
+},
+"zynqmp_fsbl_bsp": {"category": "",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Disable or Enable Optimization for FSBL's BSP. ZynqMP FSBL will set this to true",
+"permit": "",
+"options": {},
+"range": "",
+},
+},
+}]. Thread: Worker-38
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:34:55.134
+!MESSAGE XSCT Command: [disconnect tcfchan#1], Thread: Thread-2322
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:34:55.138
+!MESSAGE XSCT command with result: [disconnect tcfchan#1], Result: [null, ]. Thread: Thread-2322
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:10.051
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:12.215
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#2]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:12.216
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:12.737
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Xilinx HW-Z1-ZCU104 FT4232H 19693A]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:12.738
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:12.767
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Xilinx HW-Z1-ZCU104 FT4232H 19693A]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:12.767
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:12.789
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Result: [null,      2  xczu7 (idcode 14730093 irlen 12 fpga)
+     5  arm_dap (idcode 5ba00477 irlen 4)]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:12.790
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:12.797
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Xilinx HW-Z1-ZCU104 FT4232H 19693A]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:12.798
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:12.819
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Result: [null,      2  xczu7 (idcode 14730093 irlen 12 fpga)
+     5  arm_dap (idcode 5ba00477 irlen 4)]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:12.820
+!MESSAGE XSCT Command: [ ::hsi::utils::set_current_hw_sw C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss ], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:19.556
+!MESSAGE XSCT command with result: [ ::hsi::utils::set_current_hw_sw C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss ], Result: [null, ]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:19.556
+!MESSAGE XSCT Command: [::hsi::utils::get_hw_sw_details -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:19.559
+!MESSAGE XSCT command with result: [::hsi::utils::get_hw_sw_details -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Result: [null, {"procname": "psu_cortexa53_0",
+"osname": "standalone",
+"osver": "6.8",
+}]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:19.560
+!MESSAGE XSCT Command: [::hsi::utils::get_config_params_for_sw -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:21.925
+!MESSAGE XSCT command with result: [::hsi::utils::get_config_params_for_sw -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Result: null. Thread: Worker-47
+
+!ENTRY org.eclipse.tcf 4 0 2025-11-24 19:35:21.926
+!MESSAGE TCF channel terminated
+!STACK 0
+java.net.SocketException: Connection reset
+	at java.net.SocketInputStream.read(SocketInputStream.java:209)
+	at java.net.SocketInputStream.read(SocketInputStream.java:141)
+	at java.io.BufferedInputStream.read1(BufferedInputStream.java:284)
+	at java.io.BufferedInputStream.read(BufferedInputStream.java:345)
+	at java.io.FilterInputStream.read(FilterInputStream.java:107)
+	at org.eclipse.tcf.core.ChannelTCP.get(ChannelTCP.java:185)
+	at org.eclipse.tcf.core.StreamChannel.read(StreamChannel.java:84)
+	at org.eclipse.tcf.core.AbstractChannel$1.run(AbstractChannel.java:327)
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:26.015
+!MESSAGE XSCT Command: [enable_info_messages], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:26.016
+!MESSAGE XSCT command with result: [enable_info_messages], Result: [null, ]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:26.016
+!MESSAGE XSCT Command: [::hsi::utils::init_repo], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:26.230
+!MESSAGE XSCT command with result: [::hsi::utils::init_repo], Result: [null, ]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:26.230
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:26.232
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [{Format=Invalid target. Use "connect" command to connect to hw_server/TCF agent, Time=1763984126232, Code=1}, ]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:29.676
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:29.681
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#1]. Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:29.681
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:30.220
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1  Xilinx HW-Z1-ZCU104 FT4232H 19693A]. Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:30.221
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:30.259
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1  Xilinx HW-Z1-ZCU104 FT4232H 19693A]. Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:30.259
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:30.279
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Result: [null,      2  xczu7 (idcode 14730093 irlen 12 fpga)
+     5  arm_dap (idcode 5ba00477 irlen 4)]. Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:30.280
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:30.288
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1  Xilinx HW-Z1-ZCU104 FT4232H 19693A]. Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:30.289
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:30.309
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Result: [null,      2  xczu7 (idcode 14730093 irlen 12 fpga)
+     5  arm_dap (idcode 5ba00477 irlen 4)]. Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:30.309
+!MESSAGE XSCT Command: [ ::hsi::utils::set_current_hw_sw C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss ], Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:38.609
+!MESSAGE XSCT command with result: [ ::hsi::utils::set_current_hw_sw C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss ], Result: [null, ]. Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:38.609
+!MESSAGE XSCT Command: [::hsi::utils::get_hw_sw_details -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:38.612
+!MESSAGE XSCT command with result: [::hsi::utils::get_hw_sw_details -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Result: [null, {"procname": "psu_cortexa53_0",
+"osname": "standalone",
+"osver": "6.8",
+}]. Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:38.613
+!MESSAGE XSCT Command: [::hsi::utils::get_config_params_for_sw -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:38.649
+!MESSAGE XSCT command with result: [::hsi::utils::get_config_params_for_sw -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Result: [null, {"psu_cortexa53_0": {"archiver": {"category": "",
+"value": "aarch64-none-elf-ar",
+"default": "aarch64-none-elf-ar",
+"type": "string",
+"desc": "Archiver used to archive libraries for both BSP generation as well as for applications",
+"permit": "",
+"options": {},
+"range": "",
+},
+"compiler": {"category": "",
+"value": "aarch64-none-elf-gcc",
+"default": "aarch64-none-elf-gcc",
+"type": "string",
+"desc": "Compiler used to compile both BSP/Libraries and Applications.",
+"permit": "",
+"options": {},
+"range": "",
+},
+"compiler_flags": {"category": "",
+"value": "-O2 -c",
+"default": "-O2 -c",
+"type": "string",
+"desc": "Compiler flags used in BSP and library generation. '-c' flag stands for 'compile and assemble, but do not link'. Without this flag, gcc tries to link the code, which will fail bacause there is no application involved during libgen. '-O2' can be overwritten by extra compiler flags",
+"permit": "none",
+"options": {},
+"range": "",
+},
+"exec_mode": {"category": "",
+"value": "aarch64",
+"default": "aarch64",
+"type": "enum",
+"desc": "Execution mode of the processor - aarch32 vs aarch64",
+"permit": "",
+"options": {"AARCH32": "aarch32",
+"AARCH64": "aarch64",
+},
+"range": "",
+},
+"extra_compiler_flags": {"category": "",
+"value": "-g -Wall -Wextra",
+"default": "-g -Wall -Wextra",
+"type": "string",
+"desc": "Extra compiler flags used in BSP and library generation.",
+"permit": "",
+"options": {},
+"range": "",
+},
+},
+"standalone": {"enable_sw_intrusive_profiling": {"category": "sw_intrusive_profiling",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Enable S/W Intrusive Profiling on Hardware Targets",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"hypervisor_guest": {"category": "",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Enable hypervisor guest support for A53 64bit EL1 Non-Secure. If hypervisor_guest is not selected, BSP will be built for EL3.",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"lockstep_mode_debug": {"category": "",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Enable debug logic in non-JTAG boot mode, when Cortex R5 is configured in lockstep mode",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"microblaze_exceptions": {"category": "microblaze_exceptions",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Enable MicroBlaze Exceptions",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"predecode_fpu_exceptions": {"category": "microblaze_exceptions",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "(MicroBlaze) Predecode FPU exceptions and save operand info before invoking user registered exception handler.",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"profile_timer": {"category": "sw_intrusive_profiling",
+"value": "none",
+"default": "none",
+"type": "peripheral_instance",
+"desc": "Specify the Timer to use for Profiling. For PowerPC system, specify none to use PIT timer. For ARM system, specify none to use SCU timer",
+"permit": "",
+"options": {},
+"range": "",
+},
+"sleep_timer": {"category": "",
+"value": "none",
+"default": "none",
+"type": "peripheral_instance",
+"desc": "This parameter is used to select specific timer for sleep functionality",
+"permit": "user",
+"options": {},
+"range": "psu_ttc_3 psu_ttc_2 psu_ttc_1 psu_ttc_0 psu_iou_scntr psu_iou_scntrs",
+},
+"stdin": {"category": "",
+"value": "psu_uart_0",
+"default": "none",
+"type": "peripheral_instance",
+"desc": "stdin peripheral",
+"permit": "",
+"options": {},
+"range": "psu_coresight_0 psu_uart_0 psu_uart_1",
+},
+"stdout": {"category": "",
+"value": "psu_uart_0",
+"default": "none",
+"type": "peripheral_instance",
+"desc": "stdout peripheral",
+"permit": "",
+"options": {},
+"range": "psu_coresight_0 psu_uart_0 psu_uart_1",
+},
+"ttc_select_cntr": {"category": "",
+"value": "2",
+"default": "2",
+"type": "enum",
+"desc": "Selects the counter to be used in the repective module. Allowed range is 0-2",
+"permit": "user",
+"options": {"0": "0",
+"1": "1",
+"2": "2",
+},
+"range": "",
+},
+"zynqmp_fsbl_bsp": {"category": "",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Disable or Enable Optimization for FSBL's BSP. ZynqMP FSBL will set this to true",
+"permit": "",
+"options": {},
+"range": "",
+},
+},
+}]. Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:38.650
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:38.657
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1  Xilinx HW-Z1-ZCU104 FT4232H 19693A]. Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:38.657
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:38.677
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Result: [null,      2  xczu7 (idcode 14730093 irlen 12 fpga)
+     5  arm_dap (idcode 5ba00477 irlen 4)]. Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:38.678
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:38.684
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1  Xilinx HW-Z1-ZCU104 FT4232H 19693A]. Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:38.685
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:38.706
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Result: [null,      2  xczu7 (idcode 14730093 irlen 12 fpga)
+     5  arm_dap (idcode 5ba00477 irlen 4)]. Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:38.707
+!MESSAGE XSCT Command: [version -server], Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:38.708
+!MESSAGE XSCT command with result: [version -server], Result: [null, 2018.3]. Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:38.709
+!MESSAGE XSCT Command: [version], Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:38.710
+!MESSAGE XSCT command with result: [version], Result: [null, xsct 2018.3
+SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.]. Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:38.710
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:38.717
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1  Xilinx HW-Z1-ZCU104 FT4232H 19693A]. Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:38.718
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:38.736
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Result: [null,      2  xczu7 (idcode 14730093 irlen 12 fpga)
+     5  arm_dap (idcode 5ba00477 irlen 4)]. Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:38.736
+!MESSAGE XSCT Command: [jtag targets -set -filter {name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level == 0}], Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:38.759
+!MESSAGE XSCT command with result: [jtag targets -set -filter {name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level == 0}], Result: [null, ]. Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:38.759
+!MESSAGE XSCT Command: [jtag frequency], Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:38.761
+!MESSAGE XSCT command with result: [jtag frequency], Result: [null, 15000000]. Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:38.761
+!MESSAGE XSCT Command: [source C:/Xilinx/SDK/2018.3/scripts/sdk/util/zynqmp_utils.tcl], Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:38.762
+!MESSAGE XSCT command with result: [source C:/Xilinx/SDK/2018.3/scripts/sdk/util/zynqmp_utils.tcl], Result: [null, ]. Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:38.762
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A"} -index 1], Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:38.792
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A"} -index 1], Result: [null, ]. Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:38.792
+!MESSAGE XSCT Command: [loadhw -hw C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf -mem-ranges [list {0x80000000 0xbfffffff} {0x400000000 0x5ffffffff} {0x1000000000 0x7fffffffff}]], Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:39.059
+!MESSAGE XSCT command with result: [loadhw -hw C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf -mem-ranges [list {0x80000000 0xbfffffff} {0x400000000 0x5ffffffff} {0x1000000000 0x7fffffffff}]], Result: [null, design_1_wrapper]. Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:39.060
+!MESSAGE XSCT Command: [configparams force-mem-access 1], Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:39.062
+!MESSAGE XSCT command with result: [configparams force-mem-access 1], Result: [null, ]. Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:39.062
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A"} -index 1], Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:39.089
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A"} -index 1], Result: [null, ]. Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:39.090
+!MESSAGE XSCT Command: [source C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/psu_init.tcl], Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:39.098
+!MESSAGE XSCT command with result: [source C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/psu_init.tcl], Result: [null, ]. Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:39.098
+!MESSAGE XSCT Command: [psu_init], Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:40.311
+!MESSAGE XSCT command with result: [psu_init], Result: [null, ]. Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:40.312
+!MESSAGE XSCT Command: [after 1000], Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:41.314
+!MESSAGE XSCT command with result: [after 1000], Result: [null, ]. Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:41.315
+!MESSAGE XSCT Command: [psu_ps_pl_isolation_removal], Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:41.329
+!MESSAGE XSCT command with result: [psu_ps_pl_isolation_removal], Result: [null, ]. Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:41.330
+!MESSAGE XSCT Command: [after 1000], Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:42.336
+!MESSAGE XSCT command with result: [after 1000], Result: [null, ]. Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:42.337
+!MESSAGE XSCT Command: [psu_ps_pl_reset_config], Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:42.371
+!MESSAGE XSCT command with result: [psu_ps_pl_reset_config], Result: [null, ]. Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:42.371
+!MESSAGE XSCT Command: [catch {psu_protection}], Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:42.390
+!MESSAGE XSCT command with result: [catch {psu_protection}], Result: [null, 0]. Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:42.391
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~"*A53*0" && jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A"} -index 1], Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:42.421
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~"*A53*0" && jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A"} -index 1], Result: [null, ]. Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:42.421
+!MESSAGE XSCT Command: [rst -processor], Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:42.488
+!MESSAGE XSCT command with result: [rst -processor], Result: [null, ]. Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:42.489
+!MESSAGE XSCT Command: [dow C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122/Debug/20251122.elf], Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:43.196
+!MESSAGE XSCT command with result: [dow C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122/Debug/20251122.elf], Result: [null, ]. Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:43.196
+!MESSAGE XSCT Command: [configparams force-mem-access 0], Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:43.198
+!MESSAGE XSCT command with result: [configparams force-mem-access 0], Result: [null, ]. Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:43.200
+!MESSAGE XSCT Command: [ ::hsi::utils::set_current_hw_sw C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss ], Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:43.202
+!MESSAGE XSCT command with result: [ ::hsi::utils::set_current_hw_sw C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss ], Result: [null, ]. Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:43.203
+!MESSAGE XSCT Command: [::hsi::utils::get_hw_sw_details -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:43.206
+!MESSAGE XSCT command with result: [::hsi::utils::get_hw_sw_details -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Result: [null, {"procname": "psu_cortexa53_0",
+"osname": "standalone",
+"osver": "6.8",
+}]. Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:43.206
+!MESSAGE XSCT Command: [::hsi::utils::get_config_params_for_sw -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:35:43.243
+!MESSAGE XSCT command with result: [::hsi::utils::get_config_params_for_sw -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Result: [null, {"psu_cortexa53_0": {"archiver": {"category": "",
+"value": "aarch64-none-elf-ar",
+"default": "aarch64-none-elf-ar",
+"type": "string",
+"desc": "Archiver used to archive libraries for both BSP generation as well as for applications",
+"permit": "",
+"options": {},
+"range": "",
+},
+"compiler": {"category": "",
+"value": "aarch64-none-elf-gcc",
+"default": "aarch64-none-elf-gcc",
+"type": "string",
+"desc": "Compiler used to compile both BSP/Libraries and Applications.",
+"permit": "",
+"options": {},
+"range": "",
+},
+"compiler_flags": {"category": "",
+"value": "-O2 -c",
+"default": "-O2 -c",
+"type": "string",
+"desc": "Compiler flags used in BSP and library generation. '-c' flag stands for 'compile and assemble, but do not link'. Without this flag, gcc tries to link the code, which will fail bacause there is no application involved during libgen. '-O2' can be overwritten by extra compiler flags",
+"permit": "none",
+"options": {},
+"range": "",
+},
+"exec_mode": {"category": "",
+"value": "aarch64",
+"default": "aarch64",
+"type": "enum",
+"desc": "Execution mode of the processor - aarch32 vs aarch64",
+"permit": "",
+"options": {"AARCH32": "aarch32",
+"AARCH64": "aarch64",
+},
+"range": "",
+},
+"extra_compiler_flags": {"category": "",
+"value": "-g -Wall -Wextra",
+"default": "-g -Wall -Wextra",
+"type": "string",
+"desc": "Extra compiler flags used in BSP and library generation.",
+"permit": "",
+"options": {},
+"range": "",
+},
+},
+"standalone": {"enable_sw_intrusive_profiling": {"category": "sw_intrusive_profiling",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Enable S/W Intrusive Profiling on Hardware Targets",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"hypervisor_guest": {"category": "",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Enable hypervisor guest support for A53 64bit EL1 Non-Secure. If hypervisor_guest is not selected, BSP will be built for EL3.",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"lockstep_mode_debug": {"category": "",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Enable debug logic in non-JTAG boot mode, when Cortex R5 is configured in lockstep mode",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"microblaze_exceptions": {"category": "microblaze_exceptions",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Enable MicroBlaze Exceptions",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"predecode_fpu_exceptions": {"category": "microblaze_exceptions",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "(MicroBlaze) Predecode FPU exceptions and save operand info before invoking user registered exception handler.",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"profile_timer": {"category": "sw_intrusive_profiling",
+"value": "none",
+"default": "none",
+"type": "peripheral_instance",
+"desc": "Specify the Timer to use for Profiling. For PowerPC system, specify none to use PIT timer. For ARM system, specify none to use SCU timer",
+"permit": "",
+"options": {},
+"range": "",
+},
+"sleep_timer": {"category": "",
+"value": "none",
+"default": "none",
+"type": "peripheral_instance",
+"desc": "This parameter is used to select specific timer for sleep functionality",
+"permit": "user",
+"options": {},
+"range": "psu_ttc_3 psu_ttc_2 psu_ttc_1 psu_ttc_0 psu_iou_scntr psu_iou_scntrs",
+},
+"stdin": {"category": "",
+"value": "psu_uart_0",
+"default": "none",
+"type": "peripheral_instance",
+"desc": "stdin peripheral",
+"permit": "",
+"options": {},
+"range": "psu_coresight_0 psu_uart_0 psu_uart_1",
+},
+"stdout": {"category": "",
+"value": "psu_uart_0",
+"default": "none",
+"type": "peripheral_instance",
+"desc": "stdout peripheral",
+"permit": "",
+"options": {},
+"range": "psu_coresight_0 psu_uart_0 psu_uart_1",
+},
+"ttc_select_cntr": {"category": "",
+"value": "2",
+"default": "2",
+"type": "enum",
+"desc": "Selects the counter to be used in the repective module. Allowed range is 0-2",
+"permit": "user",
+"options": {"0": "0",
+"1": "1",
+"2": "2",
+},
+"range": "",
+},
+"zynqmp_fsbl_bsp": {"category": "",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Disable or Enable Optimization for FSBL's BSP. ZynqMP FSBL will set this to true",
+"permit": "",
+"options": {},
+"range": "",
+},
+},
+}]. Thread: Worker-46
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:36:19.191
+!MESSAGE XSCT Command: [disconnect tcfchan#1], Thread: Thread-2402
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:36:19.193
+!MESSAGE XSCT command with result: [disconnect tcfchan#1], Result: [null, ]. Thread: Thread-2402
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:43:17.865
+!MESSAGE XSCT Command: [::hsi::utils::get_bram_blocks C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf ], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:43:24.217
+!MESSAGE XSCT command with result: [::hsi::utils::get_bram_blocks C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf ], Result: [null, axi_bram_ctrl_0 axi_bram_ctrl_1]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:43:24.218
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:43:26.397
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#2]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:43:26.398
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:43:26.668
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Xilinx HW-Z1-ZCU104 FT4232H 19693A (error board power off)]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:43:26.669
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:43:26.677
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Xilinx HW-Z1-ZCU104 FT4232H 19693A (error board power off)]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:43:26.677
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A (error board power off)" && level==1}], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:43:29.703
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A (error board power off)" && level==1}], Result: [null, ]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:43:32.704
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A (error board power off)" && level==1}], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:43:35.732
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A (error board power off)" && level==1}], Result: [null, ]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:43:44.957
+!MESSAGE XSCT Command: [::hsi::utils::get_bram_blocks C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf ], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:43:44.964
+!MESSAGE XSCT command with result: [::hsi::utils::get_bram_blocks C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf ], Result: [null, axi_bram_ctrl_0 axi_bram_ctrl_1]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:43:44.965
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:43:44.967
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#2]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:43:44.967
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:43:44.976
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Xilinx HW-Z1-ZCU104 FT4232H 19693A]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:43:44.976
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:43:44.983
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Xilinx HW-Z1-ZCU104 FT4232H 19693A]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:43:44.983
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:43:45.005
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Result: [null,      2  xczu7 (idcode 14730093 irlen 12 fpga)
+     3  arm_dap (idcode 5ba00477 irlen 4)]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:43:45.005
+!MESSAGE XSCT Command: [targets -set -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==0} -index 0], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:43:45.036
+!MESSAGE XSCT command with result: [targets -set -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==0} -index 0], Result: [null, ]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:43:45.037
+!MESSAGE XSCT Command: [fpga -file C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/design_1_wrapper.bit], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:43:56.015
+!MESSAGE XSCT command with result: [fpga -file C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/design_1_wrapper.bit], Result: [null, ]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:43:56.816
+!MESSAGE XSCT Command: [::hsi::utils::get_bram_blocks C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf ], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:43:56.824
+!MESSAGE XSCT command with result: [::hsi::utils::get_bram_blocks C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf ], Result: [null, axi_bram_ctrl_0 axi_bram_ctrl_1]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:01.502
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:01.504
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#2]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:01.504
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:01.513
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Xilinx HW-Z1-ZCU104 FT4232H 19693A]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:01.514
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:01.521
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Xilinx HW-Z1-ZCU104 FT4232H 19693A]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:01.521
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:01.543
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Result: [null,      2  xczu7 (idcode 14730093 irlen 12 fpga)
+     3  arm_dap (idcode 5ba00477 irlen 4)]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:01.543
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:01.551
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Xilinx HW-Z1-ZCU104 FT4232H 19693A]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:01.552
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:01.575
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Result: [null,      2  xczu7 (idcode 14730093 irlen 12 fpga)
+     3  arm_dap (idcode 5ba00477 irlen 4)]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:01.576
+!MESSAGE XSCT Command: [ ::hsi::utils::set_current_hw_sw C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss ], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:01.578
+!MESSAGE XSCT command with result: [ ::hsi::utils::set_current_hw_sw C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss ], Result: [null, ]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:01.579
+!MESSAGE XSCT Command: [::hsi::utils::get_hw_sw_details -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:01.582
+!MESSAGE XSCT command with result: [::hsi::utils::get_hw_sw_details -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Result: [null, {"procname": "psu_cortexa53_0",
+"osname": "standalone",
+"osver": "6.8",
+}]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:01.582
+!MESSAGE XSCT Command: [::hsi::utils::get_config_params_for_sw -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:03.927
+!MESSAGE XSCT command with result: [::hsi::utils::get_config_params_for_sw -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Result: null. Thread: Worker-47
+
+!ENTRY org.eclipse.tcf 4 0 2025-11-24 19:44:03.928
+!MESSAGE TCF channel terminated
+!STACK 0
+java.net.SocketException: Connection reset
+	at java.net.SocketInputStream.read(SocketInputStream.java:209)
+	at java.net.SocketInputStream.read(SocketInputStream.java:141)
+	at java.io.BufferedInputStream.read1(BufferedInputStream.java:284)
+	at java.io.BufferedInputStream.read(BufferedInputStream.java:345)
+	at java.io.FilterInputStream.read(FilterInputStream.java:107)
+	at org.eclipse.tcf.core.ChannelTCP.get(ChannelTCP.java:185)
+	at org.eclipse.tcf.core.StreamChannel.read(StreamChannel.java:84)
+	at org.eclipse.tcf.core.AbstractChannel$1.run(AbstractChannel.java:327)
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:08.026
+!MESSAGE XSCT Command: [enable_info_messages], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:08.029
+!MESSAGE XSCT command with result: [enable_info_messages], Result: [null, ]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:08.030
+!MESSAGE XSCT Command: [::hsi::utils::init_repo], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:08.234
+!MESSAGE XSCT command with result: [::hsi::utils::init_repo], Result: [null, ]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:08.235
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:08.236
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [{Format=Invalid target. Use "connect" command to connect to hw_server/TCF agent, Time=1763984648236, Code=1}, ]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:13.684
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:13.690
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#1]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:13.690
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:14.227
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1  Xilinx HW-Z1-ZCU104 FT4232H 19693A]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:14.228
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:14.234
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1  Xilinx HW-Z1-ZCU104 FT4232H 19693A]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:14.234
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:14.255
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Result: [null,      2  xczu7 (idcode 14730093 irlen 12 fpga)
+     5  arm_dap (idcode 5ba00477 irlen 4)]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:14.256
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:14.262
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1  Xilinx HW-Z1-ZCU104 FT4232H 19693A]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:14.263
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:14.283
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Result: [null,      2  xczu7 (idcode 14730093 irlen 12 fpga)
+     5  arm_dap (idcode 5ba00477 irlen 4)]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:14.284
+!MESSAGE XSCT Command: [ ::hsi::utils::set_current_hw_sw C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss ], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:22.735
+!MESSAGE XSCT command with result: [ ::hsi::utils::set_current_hw_sw C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss ], Result: [null, ]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:22.736
+!MESSAGE XSCT Command: [::hsi::utils::get_hw_sw_details -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:22.739
+!MESSAGE XSCT command with result: [::hsi::utils::get_hw_sw_details -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Result: [null, {"procname": "psu_cortexa53_0",
+"osname": "standalone",
+"osver": "6.8",
+}]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:22.739
+!MESSAGE XSCT Command: [::hsi::utils::get_config_params_for_sw -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:22.776
+!MESSAGE XSCT command with result: [::hsi::utils::get_config_params_for_sw -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Result: [null, {"psu_cortexa53_0": {"archiver": {"category": "",
+"value": "aarch64-none-elf-ar",
+"default": "aarch64-none-elf-ar",
+"type": "string",
+"desc": "Archiver used to archive libraries for both BSP generation as well as for applications",
+"permit": "",
+"options": {},
+"range": "",
+},
+"compiler": {"category": "",
+"value": "aarch64-none-elf-gcc",
+"default": "aarch64-none-elf-gcc",
+"type": "string",
+"desc": "Compiler used to compile both BSP/Libraries and Applications.",
+"permit": "",
+"options": {},
+"range": "",
+},
+"compiler_flags": {"category": "",
+"value": "-O2 -c",
+"default": "-O2 -c",
+"type": "string",
+"desc": "Compiler flags used in BSP and library generation. '-c' flag stands for 'compile and assemble, but do not link'. Without this flag, gcc tries to link the code, which will fail bacause there is no application involved during libgen. '-O2' can be overwritten by extra compiler flags",
+"permit": "none",
+"options": {},
+"range": "",
+},
+"exec_mode": {"category": "",
+"value": "aarch64",
+"default": "aarch64",
+"type": "enum",
+"desc": "Execution mode of the processor - aarch32 vs aarch64",
+"permit": "",
+"options": {"AARCH32": "aarch32",
+"AARCH64": "aarch64",
+},
+"range": "",
+},
+"extra_compiler_flags": {"category": "",
+"value": "-g -Wall -Wextra",
+"default": "-g -Wall -Wextra",
+"type": "string",
+"desc": "Extra compiler flags used in BSP and library generation.",
+"permit": "",
+"options": {},
+"range": "",
+},
+},
+"standalone": {"enable_sw_intrusive_profiling": {"category": "sw_intrusive_profiling",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Enable S/W Intrusive Profiling on Hardware Targets",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"hypervisor_guest": {"category": "",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Enable hypervisor guest support for A53 64bit EL1 Non-Secure. If hypervisor_guest is not selected, BSP will be built for EL3.",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"lockstep_mode_debug": {"category": "",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Enable debug logic in non-JTAG boot mode, when Cortex R5 is configured in lockstep mode",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"microblaze_exceptions": {"category": "microblaze_exceptions",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Enable MicroBlaze Exceptions",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"predecode_fpu_exceptions": {"category": "microblaze_exceptions",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "(MicroBlaze) Predecode FPU exceptions and save operand info before invoking user registered exception handler.",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"profile_timer": {"category": "sw_intrusive_profiling",
+"value": "none",
+"default": "none",
+"type": "peripheral_instance",
+"desc": "Specify the Timer to use for Profiling. For PowerPC system, specify none to use PIT timer. For ARM system, specify none to use SCU timer",
+"permit": "",
+"options": {},
+"range": "",
+},
+"sleep_timer": {"category": "",
+"value": "none",
+"default": "none",
+"type": "peripheral_instance",
+"desc": "This parameter is used to select specific timer for sleep functionality",
+"permit": "user",
+"options": {},
+"range": "psu_ttc_3 psu_ttc_2 psu_ttc_1 psu_ttc_0 psu_iou_scntr psu_iou_scntrs",
+},
+"stdin": {"category": "",
+"value": "psu_uart_0",
+"default": "none",
+"type": "peripheral_instance",
+"desc": "stdin peripheral",
+"permit": "",
+"options": {},
+"range": "psu_coresight_0 psu_uart_0 psu_uart_1",
+},
+"stdout": {"category": "",
+"value": "psu_uart_0",
+"default": "none",
+"type": "peripheral_instance",
+"desc": "stdout peripheral",
+"permit": "",
+"options": {},
+"range": "psu_coresight_0 psu_uart_0 psu_uart_1",
+},
+"ttc_select_cntr": {"category": "",
+"value": "2",
+"default": "2",
+"type": "enum",
+"desc": "Selects the counter to be used in the repective module. Allowed range is 0-2",
+"permit": "user",
+"options": {"0": "0",
+"1": "1",
+"2": "2",
+},
+"range": "",
+},
+"zynqmp_fsbl_bsp": {"category": "",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Disable or Enable Optimization for FSBL's BSP. ZynqMP FSBL will set this to true",
+"permit": "",
+"options": {},
+"range": "",
+},
+},
+}]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:22.777
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:22.784
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1  Xilinx HW-Z1-ZCU104 FT4232H 19693A]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:22.784
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:22.806
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Result: [null,      2  xczu7 (idcode 14730093 irlen 12 fpga)
+     5  arm_dap (idcode 5ba00477 irlen 4)]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:22.806
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:22.813
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1  Xilinx HW-Z1-ZCU104 FT4232H 19693A]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:22.814
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:22.834
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Result: [null,      2  xczu7 (idcode 14730093 irlen 12 fpga)
+     5  arm_dap (idcode 5ba00477 irlen 4)]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:22.834
+!MESSAGE XSCT Command: [version -server], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:22.836
+!MESSAGE XSCT command with result: [version -server], Result: [null, 2018.3]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:22.837
+!MESSAGE XSCT Command: [version], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:22.838
+!MESSAGE XSCT command with result: [version], Result: [null, xsct 2018.3
+SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:22.838
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:22.845
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1  Xilinx HW-Z1-ZCU104 FT4232H 19693A]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:22.845
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:22.863
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level==1}], Result: [null,      2  xczu7 (idcode 14730093 irlen 12 fpga)
+     5  arm_dap (idcode 5ba00477 irlen 4)]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:22.863
+!MESSAGE XSCT Command: [jtag targets -set -filter {name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level == 0}], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:22.885
+!MESSAGE XSCT command with result: [jtag targets -set -filter {name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A" && level == 0}], Result: [null, ]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:22.885
+!MESSAGE XSCT Command: [jtag frequency], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:22.887
+!MESSAGE XSCT command with result: [jtag frequency], Result: [null, 15000000]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:22.887
+!MESSAGE XSCT Command: [source C:/Xilinx/SDK/2018.3/scripts/sdk/util/zynqmp_utils.tcl], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:22.889
+!MESSAGE XSCT command with result: [source C:/Xilinx/SDK/2018.3/scripts/sdk/util/zynqmp_utils.tcl], Result: [null, ]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:22.889
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A"} -index 1], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:22.918
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A"} -index 1], Result: [null, ]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:22.918
+!MESSAGE XSCT Command: [loadhw -hw C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf -mem-ranges [list {0x80000000 0xbfffffff} {0x400000000 0x5ffffffff} {0x1000000000 0x7fffffffff}]], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:23.210
+!MESSAGE XSCT command with result: [loadhw -hw C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf -mem-ranges [list {0x80000000 0xbfffffff} {0x400000000 0x5ffffffff} {0x1000000000 0x7fffffffff}]], Result: [null, design_1_wrapper]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:23.211
+!MESSAGE XSCT Command: [configparams force-mem-access 1], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:23.213
+!MESSAGE XSCT command with result: [configparams force-mem-access 1], Result: [null, ]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:23.213
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A"} -index 1], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:23.242
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A"} -index 1], Result: [null, ]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:23.243
+!MESSAGE XSCT Command: [source C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/psu_init.tcl], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:23.250
+!MESSAGE XSCT command with result: [source C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/psu_init.tcl], Result: [null, ]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:23.251
+!MESSAGE XSCT Command: [psu_init], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:24.511
+!MESSAGE XSCT command with result: [psu_init], Result: [null, ]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:24.512
+!MESSAGE XSCT Command: [after 1000], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:25.524
+!MESSAGE XSCT command with result: [after 1000], Result: [null, ]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:25.525
+!MESSAGE XSCT Command: [psu_ps_pl_isolation_removal], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:25.535
+!MESSAGE XSCT command with result: [psu_ps_pl_isolation_removal], Result: [null, ]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:25.535
+!MESSAGE XSCT Command: [after 1000], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:26.548
+!MESSAGE XSCT command with result: [after 1000], Result: [null, ]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:26.549
+!MESSAGE XSCT Command: [psu_ps_pl_reset_config], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:26.584
+!MESSAGE XSCT command with result: [psu_ps_pl_reset_config], Result: [null, ]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:26.584
+!MESSAGE XSCT Command: [catch {psu_protection}], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:26.605
+!MESSAGE XSCT command with result: [catch {psu_protection}], Result: [null, 0]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:26.605
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~"*A53*0" && jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A"} -index 1], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:26.630
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~"*A53*0" && jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A"} -index 1], Result: [null, ]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:26.630
+!MESSAGE XSCT Command: [rst -processor], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:26.739
+!MESSAGE XSCT command with result: [rst -processor], Result: [null, ]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:26.739
+!MESSAGE XSCT Command: [dow C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122/Debug/20251122.elf], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:27.500
+!MESSAGE XSCT command with result: [dow C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122/Debug/20251122.elf], Result: [null, ]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:27.501
+!MESSAGE XSCT Command: [configparams force-mem-access 0], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:27.503
+!MESSAGE XSCT command with result: [configparams force-mem-access 0], Result: [null, ]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:27.504
+!MESSAGE XSCT Command: [ ::hsi::utils::set_current_hw_sw C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss ], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:27.506
+!MESSAGE XSCT command with result: [ ::hsi::utils::set_current_hw_sw C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss ], Result: [null, ]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:27.507
+!MESSAGE XSCT Command: [::hsi::utils::get_hw_sw_details -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:27.510
+!MESSAGE XSCT command with result: [::hsi::utils::get_hw_sw_details -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Result: [null, {"procname": "psu_cortexa53_0",
+"osname": "standalone",
+"osver": "6.8",
+}]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:27.511
+!MESSAGE XSCT Command: [::hsi::utils::get_config_params_for_sw -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:27.544
+!MESSAGE XSCT command with result: [::hsi::utils::get_config_params_for_sw -json C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/Lab214/Desktop/conv_64_zcu104/project_1/project_1.sdk/20251122_bsp/system.mss], Result: [null, {"psu_cortexa53_0": {"archiver": {"category": "",
+"value": "aarch64-none-elf-ar",
+"default": "aarch64-none-elf-ar",
+"type": "string",
+"desc": "Archiver used to archive libraries for both BSP generation as well as for applications",
+"permit": "",
+"options": {},
+"range": "",
+},
+"compiler": {"category": "",
+"value": "aarch64-none-elf-gcc",
+"default": "aarch64-none-elf-gcc",
+"type": "string",
+"desc": "Compiler used to compile both BSP/Libraries and Applications.",
+"permit": "",
+"options": {},
+"range": "",
+},
+"compiler_flags": {"category": "",
+"value": "-O2 -c",
+"default": "-O2 -c",
+"type": "string",
+"desc": "Compiler flags used in BSP and library generation. '-c' flag stands for 'compile and assemble, but do not link'. Without this flag, gcc tries to link the code, which will fail bacause there is no application involved during libgen. '-O2' can be overwritten by extra compiler flags",
+"permit": "none",
+"options": {},
+"range": "",
+},
+"exec_mode": {"category": "",
+"value": "aarch64",
+"default": "aarch64",
+"type": "enum",
+"desc": "Execution mode of the processor - aarch32 vs aarch64",
+"permit": "",
+"options": {"AARCH32": "aarch32",
+"AARCH64": "aarch64",
+},
+"range": "",
+},
+"extra_compiler_flags": {"category": "",
+"value": "-g -Wall -Wextra",
+"default": "-g -Wall -Wextra",
+"type": "string",
+"desc": "Extra compiler flags used in BSP and library generation.",
+"permit": "",
+"options": {},
+"range": "",
+},
+},
+"standalone": {"enable_sw_intrusive_profiling": {"category": "sw_intrusive_profiling",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Enable S/W Intrusive Profiling on Hardware Targets",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"hypervisor_guest": {"category": "",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Enable hypervisor guest support for A53 64bit EL1 Non-Secure. If hypervisor_guest is not selected, BSP will be built for EL3.",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"lockstep_mode_debug": {"category": "",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Enable debug logic in non-JTAG boot mode, when Cortex R5 is configured in lockstep mode",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"microblaze_exceptions": {"category": "microblaze_exceptions",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Enable MicroBlaze Exceptions",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"predecode_fpu_exceptions": {"category": "microblaze_exceptions",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "(MicroBlaze) Predecode FPU exceptions and save operand info before invoking user registered exception handler.",
+"permit": "user",
+"options": {},
+"range": "",
+},
+"profile_timer": {"category": "sw_intrusive_profiling",
+"value": "none",
+"default": "none",
+"type": "peripheral_instance",
+"desc": "Specify the Timer to use for Profiling. For PowerPC system, specify none to use PIT timer. For ARM system, specify none to use SCU timer",
+"permit": "",
+"options": {},
+"range": "",
+},
+"sleep_timer": {"category": "",
+"value": "none",
+"default": "none",
+"type": "peripheral_instance",
+"desc": "This parameter is used to select specific timer for sleep functionality",
+"permit": "user",
+"options": {},
+"range": "psu_ttc_3 psu_ttc_2 psu_ttc_1 psu_ttc_0 psu_iou_scntr psu_iou_scntrs",
+},
+"stdin": {"category": "",
+"value": "psu_uart_0",
+"default": "none",
+"type": "peripheral_instance",
+"desc": "stdin peripheral",
+"permit": "",
+"options": {},
+"range": "psu_coresight_0 psu_uart_0 psu_uart_1",
+},
+"stdout": {"category": "",
+"value": "psu_uart_0",
+"default": "none",
+"type": "peripheral_instance",
+"desc": "stdout peripheral",
+"permit": "",
+"options": {},
+"range": "psu_coresight_0 psu_uart_0 psu_uart_1",
+},
+"ttc_select_cntr": {"category": "",
+"value": "2",
+"default": "2",
+"type": "enum",
+"desc": "Selects the counter to be used in the repective module. Allowed range is 0-2",
+"permit": "user",
+"options": {"0": "0",
+"1": "1",
+"2": "2",
+},
+"range": "",
+},
+"zynqmp_fsbl_bsp": {"category": "",
+"value": "false",
+"default": "false",
+"type": "bool",
+"desc": "Disable or Enable Optimization for FSBL's BSP. ZynqMP FSBL will set this to true",
+"permit": "",
+"options": {},
+"range": "",
+},
+},
+}]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:27.559
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~"*A53*0" && jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A"} -index 1], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:27.587
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~"*A53*0" && jtag_cable_name =~ "Xilinx HW-Z1-ZCU104 FT4232H 19693A"} -index 1], Result: [null, ]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:27.587
+!MESSAGE XSCT Command: [con], Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:27.636
+!MESSAGE XSCT command with result: [con], Result: [null, ]. Thread: Worker-35
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:27.639
+!MESSAGE XSCT Command: [disconnect tcfchan#1], Thread: Thread-2505
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-11-24 19:44:27.643
+!MESSAGE XSCT command with result: [disconnect tcfchan#1], Result: [null, ]. Thread: Thread-2505
